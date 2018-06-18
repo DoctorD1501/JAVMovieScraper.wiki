@@ -1,0 +1,9 @@
+This project uses gradle build system.
+
+In order to build, one can use the following command: `gradle jar`
+
+In order to package the application, one can use the following command: `gradle dist`
+
+Coding style:
+this project uses a coding style defined in config/format/eclipseformat.xml file.
+The style can be checked by the `gradle spotlessCheck` command and enforced with the following command `gradle spotlessApply`
